@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good evening, I'm CyprusNguyen
 
-<!--
-**CyprusNguyen/CyprusNguyen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student · Thai, Ukrainian & a bit of German
 
-Here are some ideas to get you started:
+I'm a CS student. Lifelong learner. Writing from Hanoi.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Random fact
+
+- ⚡ I keep a notebook of error messages.
+
+## Quick intro
+
+- 💬 Ask me about type systems
+- 🔭 Currently building a Rust rewrite of something
+- 🌱 Learning Finnish and Mandarin
